@@ -7,4 +7,10 @@
 ***
 
 ## 2 . 스프링 빈 생명주기
- 1. implements InitializingBean, DisposableBean
+ 1. implements InitializingBean(빈 초기화 과정에서 무언가를 할때), DisposableBean(빈 소멸과정에서 무언가를 할때)
+
+***
+
+## 3. 스프링 빈 범위(scope)
+  스프링 컨테이너가 생성되고, 스프링 빈이 생성 될 때, **스프링빈은scope를 가지고 있습니다.**<br>
+  범위란 쉽게 생각해서 **해당하는 객체가 어디까지 영향을 미치는지 결정하는것**이라고 생각하면 됩니다.
