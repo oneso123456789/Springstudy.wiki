@@ -1,0 +1,24 @@
+###  9강 AOP
+Aspect : 공통기능<br>
+Advice : Aspect의 기능 자체<br>
+Joinpoint : Advice를 적용해야 되는 부분(ex, 필드, 메소드) (스프링에서는 메소드만 해당)<br>
+Weaving : Advice를 핵심 기능에 적용 하는 행위<br>
+
+***
+
+XML 기반의 AOP구현
+작업순서 (spring_9_2_ex1_springex)
+1) 의존설정(pom.xml)
+2) 공통 기능의 클래스 제작 -Advice
+3) XML설정 파일에 Aspect설정
+의존 설정
+``<!-- AOP -->
+
+
+``
+
+
+XML파일 설정
+``<bean id="logAOP" class="com.javalec.ex.LogAop/>``
+
+
