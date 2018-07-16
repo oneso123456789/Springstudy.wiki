@@ -20,5 +20,6 @@ XML 기반의 AOP구현
 
 XML파일 설정
 ``<bean id="logAOP" class="com.javalec.ex.LogAop/>``
+>  관점지향 : 핵심코드를 바라보면서 내가 시점에  공통 기능이 들어갈지 결정한다 가장 중요한건 핵심코드와 공통기능이 철저하게 분리되어있음 
 
 
