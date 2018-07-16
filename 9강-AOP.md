@@ -24,7 +24,7 @@ XML파일 설정
 
 ***
 
-aop Advice 종류
+aop Advice 종류<br>
 `<aop:before>` : 메소드 실행 전에 advice실행<br>
 `<aop:after-returning>` : 정상적으로 메소드 실행 후에 advice실행<br>
 `<aop:after:throwing>` : 메소드 실행중 exception 이 발생시 advice실행<br>
